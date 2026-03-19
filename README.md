@@ -1,2 +1,7 @@
-# Stepwise-Non-probabilistic-Entropy
-Stepwise Non-probabilistic Entropy encodes the irreversible dispersal of system energy distribution
+# Stepwise Non probabilistic Entropy
+
+### Stepwise Non-probabilistic Entropy encodes the irreversible dispersal of system energy distribution
+
+Stepwise Non-probabilistic Entropy tracks the irreversible updates of a system by directly computing the product of energy values of all Space Elementary Quanta (SEQ) after each discrete step. Every update follows a strict local rule—energy flows from higher-energy SEQ to adjacent lower-energy SEQ, transferring exactly one unit of energy at a time. This deterministic process yields a unique and strictly increasing entropy value at every step. Unlike traditional statistical entropy, which relies on coarse-graining and probabilistic assumptions, this entropy is the intrinsic encoding of the system's energy distribution itself: given the distribution after each update, the entropy is immediately determined; conversely, the entropy sequence completely records the system's entire evolution from an initially concentrated state toward eventual uniformity—every irreversible step leaves its indelible mark of entropy increase.
+
+For more detailed content and mathematical formulations, please visit the author's preprint and its updates released in May 2025. (Zou, Z. K. (2025). Time-Entropy Mirroring via Space Transformation and Mass-Gravity Duality via QCD-Higgs Synergy. Preprints. https://doi.org/10.20944/preprints202505.0270.v1 ; Posted: 06 May 2025)
